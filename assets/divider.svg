@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 1280 24" fill="none" role="img" aria-label="Decorative hairline divider">
+  <defs>
+    <linearGradient id="nyy-fade-left" x1="0" y1="12" x2="616" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7B93A5" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#7B93A5" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#7B93A5" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="nyy-fade-right" x1="664" y1="12" x2="1280" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7B93A5" stop-opacity="0.72"/>
+      <stop offset="0.4" stop-color="#7B93A5" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#7B93A5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11.5" width="616" height="1" fill="url(#nyy-fade-left)"/>
+  <rect x="664" y="11.5" width="616" height="1" fill="url(#nyy-fade-right)"/>
+  <path d="M640 6.2 646 12 640 17.8 634 12Z" fill="#2B9FC7"/>
+  <circle cx="616" cy="12" r="1.25" fill="#7B93A5" fill-opacity="0.75"/>
+  <circle cx="664" cy="12" r="1.25" fill="#7B93A5" fill-opacity="0.75"/>
+  <circle cx="655" cy="12" r="1.05" fill="#B38333"/>
+</svg>
