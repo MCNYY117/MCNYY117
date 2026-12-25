@@ -1,9 +1,6 @@
-# NYY · 企业 IT 经理
-
-我熟悉中大型企业的信息化架构。做整体规划时，我会先理清系统边界和数据流向，再设计跨部门共享的平台服务。
-
-在系统集成项目中，我常用 **Vibe Coding** 打通业务系统。我负责架构设计与上线验证，借助 AI 完成原型和接口开发。
-
-**系统运维**　<samp>Linux · Windows · Nginx · Docker</samp><br>**工具开发**　<samp>Python · TypeScript · C# · PHP</samp>
-
-<img src="assets/switch.svg" width="100%" alt="">
+<a href="smart-campus.stl">
+<picture>
+  <source media="(max-width: 680px)" srcset="NYY-mobile.svg">
+  <img width="100%" src="NYY-network.svg" alt="NYY · 企业 IT 经理。中大型企业信息化架构、网络安全与系统集成。网络拓扑、智慧园区与物联网。园区模型展示访客通行、楼宇通信、工业联网、机房运维和车辆出入。出口防火墙接核心交换机，核心连接接入交换机和服务器区。OA 承接业务单据与流程审批，企业自建平台内含 IT 综合管理与自研应用。ERP 支撑生产、库存和固定资产管理，对接 MES 和 WMS。 点击查看三维园区。">
+</picture>
+</a>
